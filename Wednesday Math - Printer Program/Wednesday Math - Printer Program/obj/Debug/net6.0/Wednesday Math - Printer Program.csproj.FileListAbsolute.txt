@@ -1,0 +1,15 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\bin\Debug\net6.0\Wednesday Math - Printer Program.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\bin\Debug\net6.0\Wednesday Math - Printer Program.deps.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\bin\Debug\net6.0\Wednesday Math - Printer Program.runtimeconfig.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\bin\Debug\net6.0\Wednesday Math - Printer Program.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\bin\Debug\net6.0\Wednesday Math - Printer Program.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.AssemblyInfoInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.AssemblyInfo.cs
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\refint\Wednesday Math - Printer Program.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\Wednesday Math - Printer Program.genruntimeconfig.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Wednesday Math - Printer Program\Wednesday Math - Printer Program\obj\Debug\net6.0\ref\Wednesday Math - Printer Program.dll
